@@ -4,7 +4,7 @@ Lector Android de documentos y mangas PDF con OCR latino y japonés. En los PDF 
 
 ## Descarga directa
 
-[Descargar LectorMini-OCR-arm64-v8a.apk (v3.4.0)](https://github.com/e55456825-byte/Lector-Mini/releases/download/v3.4.0/LectorMini-OCR-arm64-v8a.apk)
+[Descargar Lector Mini 3.4.0 — APK ARM64-v8a](https://github.com/e55456825-byte/Lector-Mini/releases/download/v3.4.0/app-arm64-v8a-release.apk)
 
 También puedes consultar la [página de la versión 3.4.0](https://github.com/e55456825-byte/Lector-Mini/releases/tag/v3.4.0) o ir a [la versión más reciente](https://github.com/e55456825-byte/Lector-Mini/releases/latest).
 
