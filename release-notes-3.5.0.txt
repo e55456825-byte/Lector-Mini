@@ -1,0 +1,16 @@
+Lector Mini 3.5 — APK ARM64-v8a
+
+- Añade restauración neural local con modelo MI-GAN incluido en la APK: no requiere conexión y la app no declara permiso INTERNET.
+- Al guardar, reemplaza píxeles solo en los recuadros de texto detectados por OCR, sin cubrir el globo ni la selección completa con un rectángulo blanco.
+- Incorpora el texto corregido al mismo PDF y añade «Copiar OCR original» para copiar el texto detectado antes de editarlo.
+- Actualización compatible con la versión 3.4: mantiene el mismo paquete y certificado de firma.
+
+Límites importantes
+- El fondo oculto por las letras originales no está almacenado en el PDF. La restauración es una estimación del modelo y no puede garantizarse perfecta, especialmente en tramas o ilustraciones complejas.
+- El modelo requiere aceleración GPU compatible. Si el dispositivo no la admite o falla el modelo, no se guarda la edición y el PDF original queda intacto.
+- No se pudo probar la función en un dispositivo Android físico en este entorno.
+- APK de variante release firmada con clave de depuración para pruebas; no es una firma de publicación de Google Play.
+
+Versión 3.5 (versionCode 9), Android 7.0 (API 24)+, ARM64-v8a. Tamaño aproximado: 48 MB.
+
+SHA-256: 83f641da045d688487be141b968d416a9f82637564499ef478c870010aca1a42
